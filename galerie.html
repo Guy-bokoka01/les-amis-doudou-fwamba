@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Galerie photos de l'ASBL Les Amis de Doudou Fwamba — activités, événements, mobilisation citoyenne et moments forts de l'organisation." />
+  <title>Galerie | Les Amis de Doudou Fwamba</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brun: '#54350B', or: '#CD8F1C', marron: '#81540B',
+            beige: '#F8DDB2', blanc: '#F7F7F5', noir: '#17120F', gris: '#E8E7E5',
+          },
+          fontFamily: { heading: ['Montserrat','sans-serif'], body: ['Open Sans','sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-blanc text-noir">
+
+<!-- Header -->
+<header id="main-header" class="fixed w-full z-50 top-0 left-0 bg-brun transition-shadow duration-300">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16 lg:h-[4.5rem]">
+      <a href="index.html" class="flex items-center gap-3 flex-shrink-0">
+        <img src="images/autres/logo.png" alt="Logo" class="logo-img" />
+        <div class="leading-tight">
+          <span class="font-heading font-semibold text-blanc/90 text-xs block tracking-wide">Les Amis de</span>
+          <span class="font-heading font-bold text-or text-sm block tracking-wide">Doudou Fwamba</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-0.5">
+        <a href="index.html"           class="nav-link">Accueil</a>
+        <a href="index.html#a-propos"  class="nav-link">À propos</a>
+        <a href="biographie.html"      class="nav-link">Biographie</a>
+        <a href="index.html#coordonnateur" class="nav-link">Coordonnateur</a>
+        <a href="actions.html"         class="nav-link">Nos actions</a>
+        <a href="actualites.html"      class="nav-link">Actualités</a>
+        <a href="galerie.html"         class="nav-link active">Galerie</a>
+        <a href="contact.html"         class="nav-link">Contact</a>
+        <a href="index.html#rejoindre" class="btn-or ml-3 !text-sm !py-2 !px-5">Nous rejoindre</a>
+      </nav>
+      <button id="menu-btn" class="lg:hidden text-blanc p-2 rounded-lg hover:bg-white/10" aria-label="Menu" aria-expanded="false">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="lg:hidden border-t border-white/10 pb-4">
+      <div class="py-3 space-y-0.5">
+        <a href="index.html"           class="mobile-nav-link">Accueil</a>
+        <a href="index.html#a-propos"  class="mobile-nav-link">À propos</a>
+        <a href="biographie.html"      class="mobile-nav-link">Biographie</a>
+        <a href="index.html#coordonnateur" class="mobile-nav-link">Mot du Coordonnateur</a>
+        <a href="actions.html"         class="mobile-nav-link">Nos actions</a>
+        <a href="actualites.html"      class="mobile-nav-link">Actualités</a>
+        <a href="galerie.html"         class="mobile-nav-link">Galerie</a>
+        <a href="contact.html"         class="mobile-nav-link">Contact</a>
+        <div class="px-3 pt-3"><a href="index.html#rejoindre" class="btn-or block text-center">Nous rejoindre</a></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Page Hero -->
+<div class="page-hero">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <nav class="flex items-center gap-2 text-blanc/50 font-body text-xs mb-5">
+      <a href="index.html" class="hover:text-or transition-colors">Accueil</a>
+      <span>›</span>
+      <span class="text-or">Galerie</span>
+    </nav>
+    <p class="font-heading font-semibold text-or text-sm tracking-widest uppercase mb-2">Photos et moments</p>
+    <h1 class="font-heading font-extrabold text-blanc text-3xl lg:text-5xl mb-3">Galerie</h1>
+    <p class="font-body text-blanc/65 text-base max-w-lg">
+      Retrouvez ici les moments forts de l'ASBL Les Amis de Doudou Fwamba : activités, événements,
+      rencontres et actions citoyennes.
+    </p>
+  </div>
+</div>
+
+<main class="py-16 lg:py-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Filtres -->
+    <div class="flex flex-wrap gap-3 mb-10 fade-up">
+      <button class="filter-btn active" data-filter="all">Toutes les photos</button>
+      <button class="filter-btn" data-filter="activites">Activités &amp; Événements</button>
+      <button class="filter-btn" data-filter="doudou">S.E. Doudou Fwamba</button>
+      <button class="filter-btn" data-filter="coordination">Coordination</button>
+    </div>
+
+    <!-- Grille galerie complète -->
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+
+      <!-- Activités / Autres -->
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="activites">
+        <img src="images/autres/702068728_3276567355845496_5417912528152278411_n.jpg" alt="Activité ASBL" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">Activités</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="activites">
+        <img src="images/autres/702178305_3276562885845943_1071761698094639110_n.jpg" alt="Événement ASBL" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">Événements</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="activites">
+        <img src="images/autres/702182054_3276563542512544_2629528908003239981_n.jpg" alt="Rencontre ASBL" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">Rencontres</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="activites">
+        <img src="images/autres/702320176_3276563015845930_5773675589850744360_n.jpg" alt="Mobilisation" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">Mobilisation</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="activites">
+        <img src="images/autres/702320787_3276565919178973_486006822413538393_n.jpg" alt="Action sociale" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">Action sociale</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="activites">
+        <img src="images/autres/702384027_3276565865845645_6456544178211592289_n.jpg" alt="Sensibilisation" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">Sensibilisation</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="activites">
+        <img src="images/autres/702487423_3276562125846019_8576182256298615700_n.jpg" alt="Activité communautaire" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">Communautaire</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="activites">
+        <img src="images/autres/702571138_3276565319179033_2711909838062842666_n.jpg" alt="Rassemblement" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">Rassemblement</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="activites">
+        <img src="images/autres/702746938_3276560305846201_2944248188739611095_n.jpg" alt="Activité terrain" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">Terrain</p>
+        </div>
+      </div>
+
+      <!-- Doudou Fwamba -->
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="doudou">
+        <img src="images/dudu/lui.jpeg" alt="S.E. Doudou Fwamba" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">S.E. Doudou Fwamba</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="doudou">
+        <img src="images/dudu/637390891_3190825821086317_7344694983824554641_n.jpg" alt="Doudou Fwamba" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">S.E. Doudou Fwamba</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="doudou">
+        <img src="images/dudu/637787392_3190825551086344_8427795324395981819_n.jpg" alt="Doudou Fwamba" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">S.E. Doudou Fwamba</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="doudou">
+        <img src="images/dudu/637801472_3190825774419655_540109549110116455_n.jpg" alt="Doudou Fwamba" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">S.E. Doudou Fwamba</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="doudou">
+        <img src="images/dudu/638985942_3190825594419673_6094006123085763008_n.jpg" alt="Doudou Fwamba" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">S.E. Doudou Fwamba</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="doudou">
+        <img src="images/dudu/672182341_3241923895976509_4264915524081879772_n.jpg" alt="Doudou Fwamba" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">S.E. Doudou Fwamba</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="doudou">
+        <img src="images/dudu/672667759_3245514008950831_6017270770526932262_n.jpg" alt="Doudou Fwamba" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">S.E. Doudou Fwamba</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="doudou">
+        <img src="images/dudu/672670400_3245514028950829_2179069480881589559_n.jpg" alt="Doudou Fwamba" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">S.E. Doudou Fwamba</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="doudou">
+        <img src="images/dudu/674222415_3245514005617498_51815789654962077_n.jpg" alt="Doudou Fwamba" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">S.E. Doudou Fwamba</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="doudou">
+        <img src="images/dudu/705365677_3281848985317333_6066568471535244717_n.jpg" alt="Doudou Fwamba" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">S.E. Doudou Fwamba</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="doudou">
+        <img src="images/dudu/705429282_3281848988650666_3310183601273105994_n.jpg" alt="Doudou Fwamba" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">S.E. Doudou Fwamba</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="doudou">
+        <img src="images/dudu/705503599_3281849011983997_2673573106498456988_n.jpg" alt="Doudou Fwamba" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">S.E. Doudou Fwamba</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="doudou">
+        <img src="images/dudu/514353073_2954462491389319_5002070721284346339_n.jpg" alt="Doudou Fwamba" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">S.E. Doudou Fwamba</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="doudou">
+        <img src="images/dudu/528326772_2991771837658384_3480114320625267379_n.jpg" alt="Doudou Fwamba" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">S.E. Doudou Fwamba</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="doudou">
+        <img src="images/dudu/622217916_3164921383676761_4124630050284540249_n.jpg" alt="Doudou Fwamba" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">S.E. Doudou Fwamba</p>
+        </div>
+      </div>
+
+      <!-- Coordination / Philippe -->
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="coordination">
+        <img src="images/philipe/pac.jpg" alt="Philippe Matanzi" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">M. Philippe Matanzi</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="coordination">
+        <img src="images/philipe/644502400_3199335770235322_5631635992411241916_n.jpg" alt="Coordination" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">Coordination</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="coordination">
+        <img src="images/philipe/650518772_3209740695861496_7473363249300409744_n.jpg" alt="Coordination" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">Coordination</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="coordination">
+        <img src="images/philipe/662950791_3233712080131024_431522890276355779_n.jpg" alt="Coordination" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">Coordination</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="coordination">
+        <img src="images/philipe/663267439_3233712030131029_9073561336676807580_n.jpg" alt="Coordination" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">Coordination</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="coordination">
+        <img src="images/philipe/700740940_3276565992512299_3366013147808001307_n.jpg" alt="Coordination" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">Coordination</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="coordination">
+        <img src="images/philipe/702146675_3276567435845488_6548788152045208934_n.jpg" alt="Coordination" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">Coordination</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="coordination">
+        <img src="images/philipe/702320740_3274659212702977_8468579992382741679_n.jpg" alt="Coordination" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">Coordination</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="coordination">
+        <img src="images/philipe/702746424_3276563532512545_6887793967005381732_n.jpg" alt="Coordination" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">Coordination</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="coordination">
+        <img src="images/philipe/484880450_2846488148853421_6304742073549812988_n.jpg" alt="Coordination" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">Coordination</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="coordination">
+        <img src="images/philipe/485158840_2848319195336983_4087460224301605596_n.jpg" alt="Coordination" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">Coordination</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="coordination">
+        <img src="images/philipe/486212457_2852783978223838_4645645318528852464_n.jpg" alt="Coordination" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">Coordination</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up h-48 sm:h-56 lg:h-60" data-category="coordination">
+        <img src="images/philipe/486791640_2853562684812634_747947776245215307_n.jpg" alt="Coordination" />
+        <div class="gallery-overlay">
+          <p class="text-white font-heading font-semibold text-xs">Coordination</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CTA -->
+    <div class="mt-20 text-center fade-up">
+      <p class="text-noir/55 font-body mb-5">Vous souhaitez partager vos photos avec l'ASBL ?</p>
+      <a href="contact.html" class="btn-brun">
+        Nous contacter
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+      </a>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div>
+        <a href="index.html" class="flex items-center gap-3 mb-4">
+          <img src="images/autres/logo.png" alt="Logo" class="w-12 h-12 rounded-full border-2 border-or object-cover" />
+          <div>
+            <p class="font-heading font-bold text-blanc text-sm leading-tight">Les Amis de</p>
+            <p class="font-heading font-bold text-or text-sm leading-tight">Doudou Fwamba</p>
+          </div>
+        </a>
+        <p class="text-sm text-gray-500 leading-relaxed">Une ASBL citoyenne engagée pour la rigueur, le patriotisme et la solidarité au service de la RDC.</p>
+      </div>
+      <div>
+        <h4 class="font-heading font-bold text-blanc text-sm mb-4 pb-2 border-b border-white/10">Liens rapides</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="biographie.html">Biographie</a></li>
+          <li><a href="actions.html">Nos actions</a></li>
+          <li><a href="actualites.html">Actualités</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-heading font-bold text-blanc text-sm mb-4 pb-2 border-b border-white/10">Coordination</h4>
+        <div class="space-y-2 text-sm text-gray-500">
+          <p>Coordination générale :</p>
+          <p class="text-gray-300">Monsieur Philippe Matanzi</p>
+          <p class="mt-2"><a href="mailto:contact@amisdefwamba.cd" class="text-or">contact@amisdefwamba.cd</a></p>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-heading font-bold text-blanc text-sm mb-4 pb-2 border-b border-white/10">Newsletter</h4>
+        <form class="newsletter-form space-y-2">
+          <input type="email" required placeholder="Votre adresse email"
+                 class="w-full bg-white/7 border border-white/15 text-blanc placeholder-gray-600 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:border-or transition-colors" />
+          <button type="submit" class="btn-or w-full justify-center !text-sm !py-2.5">S'abonner</button>
+        </form>
+      </div>
+    </div>
+    <div class="mt-10 pt-5 border-t border-white/8 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-gray-600">
+      <p>© 2026 Les Amis de Doudou Fwamba. Tous droits réservés.</p>
+      <p>Designed and developed by <span class="text-or font-heading font-semibold">Guy Bokoka</span></p>
+    </div>
+  </div>
+</footer>
+
+<button id="back-to-top" aria-label="Retour en haut">
+  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7"/>
+  </svg>
+</button>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

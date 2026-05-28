@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nos actions — ASBL Les Amis de Doudou Fwamba : actions sociales, mobilisation citoyenne, encadrement des membres, événements et développement communautaire." />
+  <title>Nos actions | Les Amis de Doudou Fwamba</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brun: '#54350B', or: '#CD8F1C', marron: '#81540B',
+            beige: '#F8DDB2', blanc: '#F7F7F5', noir: '#17120F', gris: '#E8E7E5',
+          },
+          fontFamily: { heading: ['Montserrat','sans-serif'], body: ['Open Sans','sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-blanc text-noir">
+
+<!-- Header -->
+<header id="main-header" class="fixed w-full z-50 top-0 left-0 bg-brun transition-shadow duration-300">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16 lg:h-[4.5rem]">
+      <a href="index.html" class="flex items-center gap-3 flex-shrink-0">
+        <img src="images/autres/logo.png" alt="Logo" class="logo-img" />
+        <div class="leading-tight">
+          <span class="font-heading font-semibold text-blanc/90 text-xs block tracking-wide">Les Amis de</span>
+          <span class="font-heading font-bold text-or text-sm block tracking-wide">Doudou Fwamba</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-0.5">
+        <a href="index.html"           class="nav-link">Accueil</a>
+        <a href="index.html#a-propos"  class="nav-link">À propos</a>
+        <a href="biographie.html"      class="nav-link">Biographie</a>
+        <a href="index.html#coordonnateur" class="nav-link">Coordonnateur</a>
+        <a href="actions.html"         class="nav-link active">Nos actions</a>
+        <a href="actualites.html"      class="nav-link">Actualités</a>
+        <a href="galerie.html"         class="nav-link">Galerie</a>
+        <a href="contact.html"         class="nav-link">Contact</a>
+        <a href="index.html#rejoindre" class="btn-or ml-3 !text-sm !py-2 !px-5">Nous rejoindre</a>
+      </nav>
+      <button id="menu-btn" class="lg:hidden text-blanc p-2 rounded-lg hover:bg-white/10" aria-label="Menu" aria-expanded="false">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="lg:hidden border-t border-white/10 pb-4">
+      <div class="py-3 space-y-0.5">
+        <a href="index.html"           class="mobile-nav-link">Accueil</a>
+        <a href="index.html#a-propos"  class="mobile-nav-link">À propos</a>
+        <a href="biographie.html"      class="mobile-nav-link">Biographie</a>
+        <a href="index.html#coordonnateur" class="mobile-nav-link">Mot du Coordonnateur</a>
+        <a href="actions.html"         class="mobile-nav-link">Nos actions</a>
+        <a href="actualites.html"      class="mobile-nav-link">Actualités</a>
+        <a href="galerie.html"         class="mobile-nav-link">Galerie</a>
+        <a href="contact.html"         class="mobile-nav-link">Contact</a>
+        <div class="px-3 pt-3"><a href="index.html#rejoindre" class="btn-or block text-center">Nous rejoindre</a></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Page Hero -->
+<div class="page-hero">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <nav class="flex items-center gap-2 text-blanc/50 font-body text-xs mb-5">
+      <a href="index.html" class="hover:text-or transition-colors">Accueil</a>
+      <span>›</span>
+      <span class="text-or">Nos actions</span>
+    </nav>
+    <p class="font-heading font-semibold text-or text-sm tracking-widest uppercase mb-2">Ce que nous faisons</p>
+    <h1 class="font-heading font-extrabold text-blanc text-3xl lg:text-5xl mb-3">Nos actions</h1>
+    <p class="font-body text-blanc/65 text-base max-w-lg">
+      L'ASBL Les Amis de Doudou Fwamba agit à travers des initiatives concrètes de mobilisation,
+      de solidarité et de développement communautaire.
+    </p>
+  </div>
+</div>
+
+<main>
+
+  <!-- Intro -->
+  <section class="py-16 lg:py-20 bg-blanc">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center fade-up">
+        <p class="text-noir/65 font-body leading-relaxed text-lg mb-6">
+          Fidèle à ses valeurs fondatrices, l'ASBL Les Amis de Doudou Fwamba développe
+          des actions concrètes et durables au service de la communauté. Chaque initiative
+          s'inscrit dans une vision globale de développement citoyen, de cohésion sociale
+          et de valorisation des bonnes pratiques.
+        </p>
+        <div class="flex flex-wrap justify-center gap-3">
+          <span class="badge">Solidarité</span>
+          <span class="badge">Mobilisation</span>
+          <span class="badge">Encadrement</span>
+          <span class="badge">Sensibilisation</span>
+          <span class="badge">Développement</span>
+          <span class="badge">Communication</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Actions détaillées -->
+  <section class="pb-16 lg:pb-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+
+      <!-- Action 1 : Actions sociales -->
+      <div class="fade-up bg-white rounded-2xl overflow-hidden border border-gris shadow-sm">
+        <div class="grid grid-cols-1 lg:grid-cols-3">
+          <div class="bg-brun flex flex-col items-center justify-center p-8 text-center min-h-[180px]">
+            <div class="action-icon mx-auto">
+              <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+              </svg>
+            </div>
+            <h2 class="font-heading font-bold text-blanc text-lg mb-1">Actions sociales</h2>
+            <p class="font-body text-or/80 text-xs">Solidarité &amp; Proximité</p>
+          </div>
+          <div class="lg:col-span-2 p-7 lg:p-8">
+            <h3 class="font-heading font-bold text-brun text-xl mb-3">Initiatives de soutien et de solidarité</h3>
+            <p class="text-noir/65 font-body leading-relaxed mb-4">
+              L'ASBL mène des initiatives concrètes de soutien et de proximité envers la communauté.
+              Ces actions s'adressent en priorité aux personnes et familles qui en ont le plus besoin,
+              dans un esprit de solidarité fidèle aux valeurs fondatrices de l'organisation.
+            </p>
+            <p class="text-noir/65 font-body leading-relaxed mb-5">
+              Distributions, visites de proximité, soutien moral et matériel : chaque action sociale
+              est pensée pour avoir un impact réel et mesurable sur les bénéficiaires.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="badge">Distribution d'aide</span>
+              <span class="badge">Visites de proximité</span>
+              <span class="badge">Soutien familial</span>
+              <span class="badge">Solidarité active</span>
+            </div>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-0 border-t border-gris">
+          <div class="p-4 text-center border-r border-gris">
+            <img src="images/autres/702746938_3276560305846201_2944248188739611095_n.jpg" alt="Action sociale" class="w-full h-28 object-cover rounded-lg" />
+          </div>
+          <div class="p-4 text-center border-r border-gris hidden sm:block">
+            <img src="images/autres/702571138_3276565319179033_2711909838062842666_n.jpg" alt="Action sociale" class="w-full h-28 object-cover rounded-lg" />
+          </div>
+          <div class="p-4 text-center border-r border-gris hidden md:block">
+            <img src="images/autres/702487423_3276562125846019_8576182256298615700_n.jpg" alt="Action sociale" class="w-full h-28 object-cover rounded-lg" />
+          </div>
+          <div class="p-4 text-center hidden md:block">
+            <img src="images/autres/702384027_3276565865845645_6456544178211592289_n.jpg" alt="Action sociale" class="w-full h-28 object-cover rounded-lg" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Action 2 : Mobilisation citoyenne -->
+      <div class="fade-up bg-white rounded-2xl overflow-hidden border border-gris shadow-sm">
+        <div class="grid grid-cols-1 lg:grid-cols-3">
+          <div class="lg:order-2 bg-marron flex flex-col items-center justify-center p-8 text-center min-h-[180px]">
+            <div class="w-[3.25rem] h-[3.25rem] bg-or/20 rounded-xl flex items-center justify-center mb-4 mx-auto">
+              <svg class="w-7 h-7 text-or" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+            </div>
+            <h2 class="font-heading font-bold text-blanc text-lg mb-1">Mobilisation citoyenne</h2>
+            <p class="font-body text-or/80 text-xs">Responsabilité &amp; Unité</p>
+          </div>
+          <div class="lg:order-1 lg:col-span-2 p-7 lg:p-8">
+            <h3 class="font-heading font-bold text-brun text-xl mb-3">Sensibilisation autour des valeurs citoyennes</h3>
+            <p class="text-noir/65 font-body leading-relaxed mb-4">
+              La mobilisation citoyenne est au cœur de la mission de l'ASBL. Par des campagnes de sensibilisation,
+              des ateliers thématiques et des sessions de dialogue, l'organisation contribue à éveiller
+              la conscience civique des membres et des citoyens congolais.
+            </p>
+            <p class="text-noir/65 font-body leading-relaxed mb-5">
+              L'accent est mis sur les valeurs de responsabilité, d'unité et de patriotisme comme leviers
+              essentiels du développement individuel et collectif.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="badge">Campagnes civiques</span>
+              <span class="badge">Ateliers thématiques</span>
+              <span class="badge">Sensibilisation</span>
+              <span class="badge">Dialogue citoyen</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action 3 : Encadrement des membres -->
+      <div class="fade-up bg-white rounded-2xl overflow-hidden border border-gris shadow-sm">
+        <div class="grid grid-cols-1 lg:grid-cols-3">
+          <div class="bg-brun flex flex-col items-center justify-center p-8 text-center min-h-[180px]">
+            <div class="action-icon mx-auto">
+              <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+              </svg>
+            </div>
+            <h2 class="font-heading font-bold text-blanc text-lg mb-1">Encadrement des membres</h2>
+            <p class="font-body text-or/80 text-xs">Organisation &amp; Accompagnement</p>
+          </div>
+          <div class="lg:col-span-2 p-7 lg:p-8">
+            <h3 class="font-heading font-bold text-brun text-xl mb-3">Organisation, accompagnement et structuration</h3>
+            <p class="text-noir/65 font-body leading-relaxed mb-4">
+              L'ASBL accorde une importance primordiale à l'encadrement de ses membres. Chaque adhérent
+              bénéficie d'un accompagnement personnalisé pour développer son engagement, ses compétences
+              et sa contribution aux activités de l'organisation.
+            </p>
+            <p class="text-noir/65 font-body leading-relaxed mb-5">
+              La structure de coordination assure un suivi régulier, favorise la communication entre membres
+              et veille à la cohésion de l'ensemble de l'organisation.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="badge">Accompagnement</span>
+              <span class="badge">Structuration</span>
+              <span class="badge">Suivi régulier</span>
+              <span class="badge">Cohésion</span>
+            </div>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-0 border-t border-gris">
+          <div class="p-4 text-center border-r border-gris">
+            <img src="images/philipe/700740940_3276565992512299_3366013147808001307_n.jpg" alt="Membres" class="w-full h-28 object-cover rounded-lg" />
+          </div>
+          <div class="p-4 text-center border-r border-gris hidden sm:block">
+            <img src="images/philipe/702320740_3274659212702977_8468579992382741679_n.jpg" alt="Membres" class="w-full h-28 object-cover rounded-lg" />
+          </div>
+          <div class="p-4 text-center border-r border-gris hidden md:block">
+            <img src="images/philipe/702746424_3276563532512545_6887793967005381732_n.jpg" alt="Membres" class="w-full h-28 object-cover rounded-lg" />
+          </div>
+          <div class="p-4 text-center hidden md:block">
+            <img src="images/philipe/663267439_3233712030131029_9073561336676807580_n.jpg" alt="Membres" class="w-full h-28 object-cover rounded-lg" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Action 4 : Rencontres et événements -->
+      <div class="fade-up bg-white rounded-2xl overflow-hidden border border-gris shadow-sm">
+        <div class="grid grid-cols-1 lg:grid-cols-3">
+          <div class="lg:order-2 bg-marron flex flex-col items-center justify-center p-8 text-center min-h-[180px]">
+            <div class="w-[3.25rem] h-[3.25rem] bg-or/20 rounded-xl flex items-center justify-center mb-4 mx-auto">
+              <svg class="w-7 h-7 text-or" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+              </svg>
+            </div>
+            <h2 class="font-heading font-bold text-blanc text-lg mb-1">Rencontres &amp; Événements</h2>
+            <p class="font-body text-or/80 text-xs">Cohésion &amp; Échanges</p>
+          </div>
+          <div class="lg:order-1 lg:col-span-2 p-7 lg:p-8">
+            <h3 class="font-heading font-bold text-brun text-xl mb-3">Activités, échanges et événements publics</h3>
+            <p class="text-noir/65 font-body leading-relaxed mb-4">
+              L'ASBL organise régulièrement des rencontres, réunions et événements publics pour
+              rassembler ses membres et renforcer les liens au sein de la communauté. Ces moments
+              d'échange sont essentiels à la vie de l'organisation et à la dynamique collective.
+            </p>
+            <p class="text-noir/65 font-body leading-relaxed mb-5">
+              Forums, conférences, cérémonies : chaque événement est une occasion de partager
+              les valeurs de l'ASBL et d'élargir le cercle de l'engagement citoyen.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="badge">Forums</span>
+              <span class="badge">Conférences</span>
+              <span class="badge">Réunions</span>
+              <span class="badge">Cérémonies</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action 5 : Communication -->
+      <div class="fade-up bg-white rounded-2xl overflow-hidden border border-gris shadow-sm">
+        <div class="grid grid-cols-1 lg:grid-cols-3">
+          <div class="bg-brun flex flex-col items-center justify-center p-8 text-center min-h-[180px]">
+            <div class="action-icon mx-auto">
+              <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z"/>
+              </svg>
+            </div>
+            <h2 class="font-heading font-bold text-blanc text-lg mb-1">Communication</h2>
+            <p class="font-body text-or/80 text-xs">Information &amp; Partage</p>
+          </div>
+          <div class="lg:col-span-2 p-7 lg:p-8">
+            <h3 class="font-heading font-bold text-brun text-xl mb-3">Diffusion de l'information et des messages de l'ASBL</h3>
+            <p class="text-noir/65 font-body leading-relaxed mb-4">
+              La communication est un pilier essentiel de l'ASBL. À travers ce site web, les réseaux sociaux
+              et d'autres canaux de communication, l'organisation partage ses messages, communiqués,
+              informations et actualités avec ses membres et le grand public.
+            </p>
+            <p class="text-noir/65 font-body leading-relaxed mb-5">
+              Une communication claire, transparente et professionnelle contribue à renforcer
+              la crédibilité de l'ASBL et à toucher un public toujours plus large.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="badge">Site web</span>
+              <span class="badge">Réseaux sociaux</span>
+              <span class="badge">Communiqués</span>
+              <span class="badge">Newsletters</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action 6 : Développement communautaire -->
+      <div class="fade-up bg-brun rounded-2xl overflow-hidden shadow-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-3">
+          <div class="flex flex-col items-center justify-center p-8 text-center min-h-[180px] border-b lg:border-b-0 lg:border-r border-white/10">
+            <div class="w-[3.25rem] h-[3.25rem] bg-or/20 rounded-xl flex items-center justify-center mb-4 mx-auto">
+              <svg class="w-7 h-7 text-or" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <h2 class="font-heading font-bold text-blanc text-lg mb-1">Développement communautaire</h2>
+            <p class="font-body text-or/80 text-xs">Progrès &amp; Cohésion</p>
+          </div>
+          <div class="lg:col-span-2 p-7 lg:p-8">
+            <h3 class="font-heading font-bold text-or text-xl mb-3">Contribution au progrès collectif</h3>
+            <p class="text-blanc/70 font-body leading-relaxed mb-4">
+              Le développement communautaire est l'horizon vers lequel tendent toutes les actions de l'ASBL.
+              En contribuant à des initiatives positives au service de la population, l'organisation s'inscrit
+              dans une vision à long terme du progrès et de la cohésion sociale.
+            </p>
+            <p class="text-blanc/70 font-body leading-relaxed mb-5">
+              Qu'il s'agisse d'appuyer des projets locaux, de valoriser des initiatives positives ou
+              de renforcer les liens entre communautés, l'ASBL est au service du développement de la RDC.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-or/15 text-or border border-or/30 text-xs font-heading font-semibold px-3 py-1 rounded-full">Initiatives locales</span>
+              <span class="bg-or/15 text-or border border-or/30 text-xs font-heading font-semibold px-3 py-1 rounded-full">Développement durable</span>
+              <span class="bg-or/15 text-or border border-or/30 text-xs font-heading font-semibold px-3 py-1 rounded-full">Cohésion sociale</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA Rejoindre -->
+  <section class="py-16 bg-gris/40">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center fade-up">
+      <h2 class="font-heading font-bold text-brun text-2xl lg:text-3xl mb-4">Participez à nos actions</h2>
+      <p class="text-noir/65 font-body leading-relaxed mb-8 max-w-2xl mx-auto">
+        Vous souhaitez contribuer à l'une de nos actions ou rejoindre notre communauté d'engagement citoyen ?
+        Contactez-nous ou remplissez le formulaire d'adhésion dès aujourd'hui.
+      </p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="index.html#rejoindre" class="btn-brun">
+          Nous rejoindre
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"/></svg>
+        </a>
+        <a href="contact.html" class="btn-outline-or">
+          Nous contacter
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div>
+        <a href="index.html" class="flex items-center gap-3 mb-4">
+          <img src="images/autres/logo.png" alt="Logo" class="w-12 h-12 rounded-full border-2 border-or object-cover" />
+          <div>
+            <p class="font-heading font-bold text-blanc text-sm leading-tight">Les Amis de</p>
+            <p class="font-heading font-bold text-or text-sm leading-tight">Doudou Fwamba</p>
+          </div>
+        </a>
+        <p class="text-sm text-gray-500 leading-relaxed">Une ASBL citoyenne engagée pour la rigueur, le patriotisme et la solidarité au service de la RDC.</p>
+      </div>
+      <div>
+        <h4 class="font-heading font-bold text-blanc text-sm mb-4 pb-2 border-b border-white/10">Liens rapides</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="biographie.html">Biographie</a></li>
+          <li><a href="actions.html">Nos actions</a></li>
+          <li><a href="actualites.html">Actualités</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-heading font-bold text-blanc text-sm mb-4 pb-2 border-b border-white/10">Coordination</h4>
+        <div class="space-y-2 text-sm text-gray-500">
+          <p>Coordination générale :</p>
+          <p class="text-gray-300">Monsieur Philippe Matanzi</p>
+          <p class="mt-2"><a href="mailto:contact@amisdefwamba.cd" class="text-or">contact@amisdefwamba.cd</a></p>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-heading font-bold text-blanc text-sm mb-4 pb-2 border-b border-white/10">Newsletter</h4>
+        <form class="newsletter-form space-y-2">
+          <input type="email" required placeholder="Votre adresse email"
+                 class="w-full bg-white/7 border border-white/15 text-blanc placeholder-gray-600 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:border-or transition-colors" />
+          <button type="submit" class="btn-or w-full justify-center !text-sm !py-2.5">S'abonner</button>
+        </form>
+      </div>
+    </div>
+    <div class="mt-10 pt-5 border-t border-white/8 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-gray-600">
+      <p>© 2026 Les Amis de Doudou Fwamba. Tous droits réservés.</p>
+      <p>Designed and developed by <span class="text-or font-heading font-semibold">Guy Bokoka</span></p>
+    </div>
+  </div>
+</footer>
+
+<button id="back-to-top" aria-label="Retour en haut">
+  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7"/>
+  </svg>
+</button>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

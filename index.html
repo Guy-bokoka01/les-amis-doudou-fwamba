@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Les Amis de Doudou Fwamba – ASBL citoyenne engagée dans la promotion des valeurs de rigueur, de patriotisme et de solidarité au service de la RDC." />
+  <meta property="og:title" content="Les Amis de Doudou Fwamba" />
+  <meta property="og:description" content="ASBL citoyenne – Rigueur, patriotisme et solidarité au service de la RDC." />
+  <meta property="og:image" content="images/autres/logo.png" />
+  <title>Les Amis de Doudou Fwamba — Accueil</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN (Play CDN with custom config) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brun:   '#54350B',
+            or:     '#CD8F1C',
+            marron: '#81540B',
+            beige:  '#F8DDB2',
+            blanc:  '#F7F7F5',
+            noir:   '#17120F',
+            gris:   '#E8E7E5',
+          },
+          fontFamily: {
+            heading: ['Montserrat', 'sans-serif'],
+            body:    ['Open Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-blanc text-noir">
+
+<!-- ═══════════════════════════════════════════════════════════
+     HEADER — Navigation fixe
+════════════════════════════════════════════════════════════ -->
+<header id="main-header" class="fixed w-full z-50 top-0 left-0 bg-brun transition-shadow duration-300">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16 lg:h-[4.5rem]">
+
+      <!-- Logo + Nom -->
+      <a href="index.html" class="flex items-center gap-3 flex-shrink-0 group">
+        <img src="images/autres/logo.png" alt="Logo Les Amis de Doudou Fwamba" class="logo-img group-hover:border-or/70 transition-colors" />
+        <div class="leading-tight">
+          <span class="font-heading font-semibold text-blanc/90 text-xs block tracking-wide">Les Amis de</span>
+          <span class="font-heading font-bold text-or text-sm block tracking-wide">Doudou Fwamba</span>
+        </div>
+      </a>
+
+      <!-- Desktop navigation -->
+      <nav class="hidden lg:flex items-center gap-0.5" aria-label="Navigation principale">
+        <a href="#hero"          class="nav-link">Accueil</a>
+        <a href="#a-propos"      class="nav-link">À propos</a>
+        <a href="biographie.html" class="nav-link">Biographie</a>
+        <a href="#coordonnateur" class="nav-link">Coordonnateur</a>
+        <a href="actions.html"   class="nav-link">Nos actions</a>
+        <a href="actualites.html" class="nav-link">Actualités</a>
+        <a href="galerie.html"   class="nav-link">Galerie</a>
+        <a href="#contact"       class="nav-link">Contact</a>
+        <a href="#rejoindre"     class="btn-or ml-3 text-sm !py-2 !px-5">Nous rejoindre</a>
+      </nav>
+
+      <!-- Hamburger mobile -->
+      <button id="menu-btn" class="lg:hidden text-blanc p-2 rounded-lg hover:bg-white/10 transition-colors" aria-label="Menu" aria-expanded="false">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="lg:hidden border-t border-white/10 pb-4">
+      <div class="py-3 space-y-0.5">
+        <a href="#hero"           class="mobile-nav-link">Accueil</a>
+        <a href="#a-propos"       class="mobile-nav-link">À propos</a>
+        <a href="biographie.html" class="mobile-nav-link">Biographie</a>
+        <a href="#coordonnateur"  class="mobile-nav-link">Mot du Coordonnateur</a>
+        <a href="actions.html"    class="mobile-nav-link">Nos actions</a>
+        <a href="actualites.html" class="mobile-nav-link">Actualités</a>
+        <a href="galerie.html"    class="mobile-nav-link">Galerie</a>
+        <a href="#contact"        class="mobile-nav-link">Contact</a>
+        <div class="px-3 pt-3">
+          <a href="#rejoindre" class="btn-or block text-center">Nous rejoindre</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 1 — HERO
+════════════════════════════════════════════════════════════ -->
+<section id="hero" class="hero-bg min-h-screen flex items-center pt-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 w-full relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+      <!-- Texte gauche -->
+      <div>
+        <div class="inline-flex items-center gap-2 bg-white/10 border border-or/30 rounded-full px-4 py-1.5 mb-6 hero-animate hero-d0">
+          <span class="w-2 h-2 rounded-full bg-or animate-pulse"></span>
+          <span class="font-heading font-semibold text-or/90 text-xs tracking-widest uppercase">ASBL Citoyenne — RDC</span>
+        </div>
+
+        <h1 class="font-heading font-extrabold text-blanc leading-tight mb-5 hero-animate hero-d1" style="font-size: clamp(2rem, 5vw, 3.5rem);">
+          Les Amis de<br />
+          <span class="text-or">Doudou Fwamba</span>
+        </h1>
+
+        <p class="font-heading font-semibold text-beige/90 text-lg mb-5 leading-snug hero-animate hero-d2">
+          Rigueur, patriotisme et solidarité au service de la RDC.
+        </p>
+
+        <p class="text-blanc/75 text-base leading-relaxed max-w-lg mb-8 font-body hero-animate hero-d3">
+          Une ASBL citoyenne engagée dans la promotion des valeurs d'unité, de responsabilité,
+          de solidarité et de développement, sous la coordination de Monsieur Philippe Matanzi.
+        </p>
+
+        <div class="flex flex-wrap gap-4 hero-animate hero-d4">
+          <a href="#a-propos" class="btn-or">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            Découvrir l'ASBL
+          </a>
+          <a href="#rejoindre" class="btn-outline-white">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"/></svg>
+            Nous rejoindre
+          </a>
+        </div>
+
+        <!-- Stats rapides -->
+        <div class="mt-12 flex flex-wrap gap-8 hero-animate hero-d5">
+          <div class="text-center">
+            <p class="font-heading font-extrabold text-or text-2xl">2024</p>
+            <p class="text-blanc/60 text-xs font-body mt-0.5">Année de fondation</p>
+          </div>
+          <div class="w-px bg-white/15 self-stretch hidden sm:block"></div>
+          <div class="text-center">
+            <p class="font-heading font-extrabold text-or text-2xl">RDC</p>
+            <p class="text-blanc/60 text-xs font-body mt-0.5">Basée à Kinshasa</p>
+          </div>
+          <div class="w-px bg-white/15 self-stretch hidden sm:block"></div>
+          <div class="text-center">
+            <p class="font-heading font-extrabold text-or text-2xl">6</p>
+            <p class="text-blanc/60 text-xs font-body mt-0.5">Valeurs fondatrices</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Logo décoratif droite -->
+      <div class="flex justify-center lg:justify-end hero-animate-logo hero-d6">
+        <div class="hero-logo-decor">
+          <img src="images/autres/logo.png"
+               alt="Logo Les Amis de Doudou Fwamba"
+               class="w-64 h-64 md:w-72 md:h-72 lg:w-80 lg:h-80 rounded-full object-cover relative z-10"
+               style="box-shadow: 0 0 0 8px rgba(205,143,28,0.18), 0 20px 60px rgba(84,53,11,0.4);" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 text-blanc/40 z-10 hidden md:flex flex-col items-center gap-2">
+    <span class="font-body text-xs tracking-widest uppercase">Défiler</span>
+    <svg class="w-5 h-5 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+    </svg>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 2 — À PROPOS
+════════════════════════════════════════════════════════════ -->
+<section id="a-propos" class="py-20 lg:py-28 bg-blanc">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- En-tête section -->
+    <div class="text-center mb-14 fade-up">
+      <p class="font-heading font-semibold text-or text-sm tracking-widest uppercase mb-2">Notre organisation</p>
+      <h2 class="font-heading font-bold text-brun text-3xl lg:text-4xl mb-4">À propos de l'ASBL</h2>
+      <div class="sep sep-center"></div>
+      <p class="text-noir/65 max-w-2xl mx-auto leading-relaxed font-body">
+        Les Amis de Doudou Fwamba est une ASBL citoyenne et associative qui rassemble des personnes
+        partageant les valeurs de patriotisme, de rigueur, de solidarité, d'unité, de responsabilité
+        et de développement.
+      </p>
+    </div>
+
+    <!-- Grille contenu -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+      <div class="fade-left">
+        <p class="text-noir/70 leading-relaxed font-body mb-5">
+          Elle se veut un cadre d'échange, de mobilisation et d'action permettant de promouvoir
+          des initiatives positives au service de la communauté. L'ASBL est une structure associative
+          indépendante, organisée autour de valeurs communes, d'actions sociales, de sensibilisation
+          citoyenne et de mobilisation communautaire.
+        </p>
+        <p class="text-noir/70 leading-relaxed font-body mb-8">
+          Dans un esprit de fraternité et d'unité — symbolisé par le logo de l'ASBL représentant
+          des mains unies autour d'un même idéal — elle rassemble des hommes et des femmes
+          engagés pour le développement et le rayonnement de la République Démocratique du Congo.
+        </p>
+        <div class="flex flex-wrap gap-2">
+          <span class="badge">Patriotisme</span>
+          <span class="badge">Rigueur</span>
+          <span class="badge">Solidarité</span>
+          <span class="badge">Unité</span>
+          <span class="badge">Responsabilité</span>
+          <span class="badge">Développement</span>
+        </div>
+      </div>
+
+      <!-- Quote block -->
+      <div class="fade-right">
+        <div class="quote-block mb-6">
+          <p class="text-brun/85 font-body text-base leading-relaxed">
+            « Une société se construit par des hommes et des femmes capables de s'unir autour
+            des valeurs positives, du travail bien fait, de la responsabilité et de l'amour du pays. »
+          </p>
+          <p class="text-marron font-heading font-semibold text-sm mt-3">— ASBL Les Amis de Doudou Fwamba</p>
+        </div>
+        <div class="bg-beige rounded-xl p-5 border border-or/20">
+          <div class="flex items-center gap-3 mb-3">
+            <img src="images/autres/logo.png" alt="Logo ASBL" class="w-12 h-12 rounded-full object-cover border-2 border-or" />
+            <div>
+              <p class="font-heading font-bold text-brun text-sm">Les Amis de Doudou Fwamba</p>
+              <p class="font-body text-marron text-xs">ASBL — Kinshasa, RDC</p>
+            </div>
+          </div>
+          <p class="text-noir/65 font-body text-sm leading-relaxed">
+            Unis autour des valeurs, engagés pour le développement.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 cartes Mission / Vision / Valeurs -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+      <!-- Mission -->
+      <div class="fade-up bg-white rounded-2xl p-7 border border-gris card-lift shadow-sm">
+        <div class="action-icon mb-4">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+        </div>
+        <h3 class="font-heading font-bold text-brun text-lg mb-3">Notre mission</h3>
+        <div class="sep" style="margin-left:0;"></div>
+        <p class="text-noir/65 font-body text-sm leading-relaxed">
+          Promouvoir les valeurs de rigueur, de solidarité et de responsabilité citoyenne
+          en rassemblant des personnes engagées autour d'un idéal commun de développement.
+        </p>
+      </div>
+
+      <!-- Vision -->
+      <div class="fade-up bg-brun rounded-2xl p-7 card-lift" style="transition-delay:0.08s;">
+        <div class="w-13 h-13 bg-or/20 rounded-xl flex items-center justify-center mb-4 w-[3.25rem] h-[3.25rem]">
+          <svg class="w-6 h-6 text-or" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+          </svg>
+        </div>
+        <h3 class="font-heading font-bold text-or text-lg mb-3">Notre vision</h3>
+        <div class="sep" style="margin-left:0;"></div>
+        <p class="text-blanc/70 font-body text-sm leading-relaxed">
+          Contribuer à une société congolaise plus unie, responsable et engagée pour
+          le développement durable et la cohésion nationale.
+        </p>
+      </div>
+
+      <!-- Valeurs -->
+      <div class="fade-up bg-white rounded-2xl p-7 border border-gris card-lift shadow-sm" style="transition-delay:0.16s;">
+        <div class="action-icon mb-4">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+          </svg>
+        </div>
+        <h3 class="font-heading font-bold text-brun text-lg mb-3">Nos valeurs</h3>
+        <div class="sep" style="margin-left:0;"></div>
+        <p class="text-noir/65 font-body text-sm leading-relaxed">
+          Patriotisme, professionnalisme, solidarité, unité, responsabilité et engagement
+          collectif au service de la nation congolaise.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 3 — BIOGRAPHIE (aperçu)
+════════════════════════════════════════════════════════════ -->
+<section id="biographie" class="py-20 lg:py-28 bg-beige/40">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+      <!-- Photo -->
+      <div class="fade-left flex justify-center lg:justify-start">
+        <div class="relative">
+          <!-- Décoration -->
+          <div class="absolute -top-5 -left-5 w-32 h-32 bg-or/10 rounded-full blur-2xl"></div>
+          <div class="absolute -bottom-5 -right-5 w-24 h-24 bg-brun/10 rounded-full blur-2xl"></div>
+          <img src="images/dudu/lui.jpeg"
+               alt="Son Excellence Doudou Fwamba, Ministre des Finances de la RDC"
+               class="relative z-10 rounded-2xl object-cover shadow-2xl"
+               style="width:380px; height:460px; max-width:100%; border: 4px solid rgba(205,143,28,0.3);" />
+          <!-- Badge -->
+          <div class="absolute -bottom-5 -right-5 bg-brun text-white rounded-xl px-4 py-3 shadow-lg z-20">
+            <p class="font-heading font-bold text-or text-sm leading-none mb-0.5">S.E. Doudou Fwamba</p>
+            <p class="font-body text-blanc/70 text-xs">Ministre des Finances — RDC</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contenu -->
+      <div class="fade-right">
+        <p class="font-heading font-semibold text-or text-sm tracking-widest uppercase mb-2">Personnalité mise en avant</p>
+        <h2 class="font-heading font-bold text-brun text-3xl lg:text-4xl mb-4">
+          Son Excellence<br />Doudou Fwamba
+        </h2>
+        <div class="sep" style="margin-left:0;"></div>
+
+        <p class="text-noir/70 font-body leading-relaxed mb-5">
+          Homme d'État congolais, économiste et expert en finances publiques,
+          Son Excellence Doudou Fwamba est l'actuel Ministre des Finances de la
+          République Démocratique du Congo. Son parcours remarquable au sein de
+          l'Administration publique congolaise en fait une figure de référence en matière
+          de gestion des finances publiques et de réforme de l'État.
+        </p>
+        <p class="text-noir/70 font-body leading-relaxed mb-5">
+          Titulaire d'un diplôme BAC+5 en Sciences Économiques et de Gestion et d'un
+          diplôme en Finances Publiques obtenu à l'École Nationale des Finances en RDC,
+          il a également été formé à l'École Nationale des Finances Publiques de France
+          (promotion Simone de Beauvoir, 2015).
+        </p>
+        <p class="text-noir/70 font-body leading-relaxed mb-8">
+          Il est l'auteur de l'ouvrage <em class="text-brun font-semibold">« La réforme des finances publiques et de
+          l'Administration en RDC – Enjeux d'un État moderne et performant »</em>, publié en 2024.
+        </p>
+
+        <!-- Mini-badges expertise -->
+        <div class="flex flex-wrap gap-2 mb-8">
+          <span class="badge">Finances publiques</span>
+          <span class="badge">Expert budgétaire</span>
+          <span class="badge">Réforme de l'État</span>
+          <span class="badge">Polyglotte</span>
+        </div>
+
+        <a href="biographie.html" class="btn-brun">
+          Lire la biographie complète
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 4 — MOT DU COORDONNATEUR
+════════════════════════════════════════════════════════════ -->
+<section id="coordonnateur" class="py-20 lg:py-28 bg-blanc">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-14 fade-up">
+      <p class="font-heading font-semibold text-or text-sm tracking-widest uppercase mb-2">Coordination de l'ASBL</p>
+      <h2 class="font-heading font-bold text-brun text-3xl lg:text-4xl mb-4">Mot du Coordonnateur</h2>
+      <div class="sep sep-center"></div>
+    </div>
+
+    <!-- Carte coordonnateur -->
+    <div class="max-w-5xl mx-auto fade-up">
+      <div class="coordonnateur-card">
+        <div class="grid grid-cols-1 md:grid-cols-3">
+
+          <!-- Photo + identité -->
+          <div class="bg-brun flex flex-col items-center justify-center p-8 text-center relative overflow-hidden">
+            <div class="absolute inset-0 opacity-5" style="background-image:url('data:image/svg+xml,...');"></div>
+            <div class="relative z-10">
+              <div class="mb-4 relative inline-block">
+                <img src="images/philipe/pac.jpg"
+                     alt="Monsieur Philippe Matanzi, Coordonnateur"
+                     class="w-36 h-36 rounded-full object-cover object-top border-4 border-or shadow-lg" />
+                <span class="absolute -bottom-1 -right-1 bg-or text-white rounded-full w-7 h-7 flex items-center justify-center text-sm shadow">
+                  <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                </span>
+              </div>
+              <h3 class="font-heading font-bold text-blanc text-lg leading-tight mb-1">Monsieur Philippe Matanzi</h3>
+              <p class="font-body text-or text-sm font-medium leading-snug mb-3">Coordonnateur de l'ASBL<br/>Les Amis de Doudou Fwamba</p>
+              <div class="w-10 h-px bg-or/50 mx-auto"></div>
+              <div class="mt-4 flex justify-center gap-2">
+                <a href="#contact" class="btn-outline-white !text-xs !py-1.5 !px-4">Nous contacter</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Message -->
+          <div class="md:col-span-2 p-8 lg:p-10 bg-white">
+            <div class="flex items-start gap-3 mb-6">
+              <svg class="w-10 h-10 text-or/30 flex-shrink-0 -mt-1" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <div>
+                <p class="font-body text-noir/75 leading-relaxed mb-4 text-[0.95rem]">
+                  Sous la coordination de Monsieur Philippe Matanzi, l'ASBL Les Amis de Doudou Fwamba
+                  s'inscrit dans une dynamique de rassemblement, de solidarité et d'engagement citoyen
+                  autour des valeurs de patriotisme, de rigueur, de professionnalisme et de service à la nation.
+                </p>
+                <p class="font-body text-noir/75 leading-relaxed mb-4 text-[0.95rem]">
+                  À travers cette plateforme, notre ambition est de présenter clairement la vision de l'ASBL,
+                  de partager nos actions, de renforcer la proximité avec nos membres et de permettre à toute
+                  personne partageant nos valeurs de mieux connaître notre organisation.
+                </p>
+                <p class="font-body text-noir/75 leading-relaxed mb-4 text-[0.95rem]">
+                  Notre engagement repose sur une conviction simple : une société se construit par des hommes
+                  et des femmes capables de s'unir autour des valeurs positives, du travail bien fait,
+                  de la responsabilité et de l'amour du pays.
+                </p>
+                <p class="font-body text-noir/75 leading-relaxed text-[0.95rem]">
+                  L'ASBL Les Amis de Doudou Fwamba se veut donc un cadre d'échange, de mobilisation
+                  et d'action, au service d'une vision citoyenne tournée vers le développement,
+                  la cohésion et la valorisation des bonnes pratiques.
+                </p>
+              </div>
+            </div>
+
+            <div class="pt-5 border-t border-gris flex items-center justify-between flex-wrap gap-3">
+              <div>
+                <p class="font-heading font-bold text-brun text-sm">Philippe Matanzi</p>
+                <p class="font-body text-marron text-xs">Coordonnateur — Les Amis de Doudou Fwamba</p>
+              </div>
+              <img src="images/autres/logo.png" alt="Logo ASBL" class="w-10 h-10 rounded-full object-cover border border-or/40" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 5 — NOS ACTIONS
+════════════════════════════════════════════════════════════ -->
+<section id="actions" class="py-20 lg:py-28 bg-gris/50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-14 fade-up">
+      <p class="font-heading font-semibold text-or text-sm tracking-widest uppercase mb-2">Ce que nous faisons</p>
+      <h2 class="font-heading font-bold text-brun text-3xl lg:text-4xl mb-4">Nos actions</h2>
+      <div class="sep sep-center"></div>
+      <p class="text-noir/65 max-w-xl mx-auto font-body">
+        L'ASBL agit à travers des initiatives concrètes de mobilisation, de solidarité et de développement communautaire.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+
+      <!-- Action 1 -->
+      <div class="fade-up bg-white rounded-2xl p-7 border border-gris card-lift shadow-sm">
+        <div class="action-icon">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+          </svg>
+        </div>
+        <h3 class="font-heading font-bold text-brun text-base mb-2">Actions sociales</h3>
+        <p class="text-noir/60 font-body text-sm leading-relaxed">
+          Initiatives de soutien, de proximité et de solidarité envers la communauté,
+          pour améliorer les conditions de vie des membres et populations ciblées.
+        </p>
+      </div>
+
+      <!-- Action 2 -->
+      <div class="fade-up bg-white rounded-2xl p-7 border border-gris card-lift shadow-sm">
+        <div class="action-icon">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+          </svg>
+        </div>
+        <h3 class="font-heading font-bold text-brun text-base mb-2">Mobilisation citoyenne</h3>
+        <p class="text-noir/60 font-body text-sm leading-relaxed">
+          Sensibilisation autour des valeurs de responsabilité, d'unité et de patriotisme
+          pour renforcer la conscience civique des membres et citoyens.
+        </p>
+      </div>
+
+      <!-- Action 3 -->
+      <div class="fade-up bg-white rounded-2xl p-7 border border-gris card-lift shadow-sm">
+        <div class="action-icon">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+          </svg>
+        </div>
+        <h3 class="font-heading font-bold text-brun text-base mb-2">Encadrement des membres</h3>
+        <p class="text-noir/60 font-body text-sm leading-relaxed">
+          Organisation, accompagnement et structuration des membres de l'ASBL pour
+          favoriser leur engagement et leur développement personnel.
+        </p>
+      </div>
+
+      <!-- Action 4 -->
+      <div class="fade-up bg-white rounded-2xl p-7 border border-gris card-lift shadow-sm">
+        <div class="action-icon">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+          </svg>
+        </div>
+        <h3 class="font-heading font-bold text-brun text-base mb-2">Rencontres et événements</h3>
+        <p class="text-noir/60 font-body text-sm leading-relaxed">
+          Activités, échanges, réunions et événements publics pour renforcer la cohésion
+          entre les membres et élargir la communauté de l'ASBL.
+        </p>
+      </div>
+
+      <!-- Action 5 -->
+      <div class="fade-up bg-white rounded-2xl p-7 border border-gris card-lift shadow-sm">
+        <div class="action-icon">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z"/>
+          </svg>
+        </div>
+        <h3 class="font-heading font-bold text-brun text-base mb-2">Communication et sensibilisation</h3>
+        <p class="text-noir/60 font-body text-sm leading-relaxed">
+          Partage des messages, communiqués et informations importantes pour informer
+          les membres et le grand public des activités de l'ASBL.
+        </p>
+      </div>
+
+      <!-- Action 6 -->
+      <div class="fade-up bg-brun rounded-2xl p-7 card-lift">
+        <div class="w-[3.25rem] h-[3.25rem] bg-or/20 rounded-xl flex items-center justify-center mb-4">
+          <svg class="w-6 h-6 text-or" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+        </div>
+        <h3 class="font-heading font-bold text-or text-base mb-2">Développement communautaire</h3>
+        <p class="text-blanc/65 font-body text-sm leading-relaxed">
+          Contribution à des initiatives positives au service de la population pour
+          favoriser le développement durable et le progrès collectif.
+        </p>
+      </div>
+    </div>
+
+    <div class="text-center mt-10">
+      <a href="actions.html" class="btn-brun">
+        Voir toutes nos actions
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 6 — ACTUALITÉS (À la une)
+════════════════════════════════════════════════════════════ -->
+<section id="actualites" class="py-20 lg:py-28 bg-blanc">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between mb-12 gap-4">
+      <div class="fade-up">
+        <p class="font-heading font-semibold text-or text-sm tracking-widest uppercase mb-2">À la une</p>
+        <h2 class="font-heading font-bold text-brun text-3xl lg:text-4xl mb-3">Actualités</h2>
+        <div class="sep" style="margin-left:0;"></div>
+      </div>
+      <a href="actualites.html" class="btn-outline-or shrink-0 fade-up self-start sm:self-end">
+        Toutes les actualités
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+      </a>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <!-- Article 1 -->
+      <article class="news-card fade-up rounded-2xl overflow-hidden border border-gris">
+        <div class="news-img-wrap">
+          <img src="images/autres/702068728_3276567355845496_5417912528152278411_n.jpg" alt="Lancement de la plateforme numérique" />
+        </div>
+        <div class="p-5">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="bg-beige text-brun font-heading font-semibold text-xs px-2.5 py-1 rounded-full">Numérique</span>
+            <span class="text-noir/40 text-xs font-body">20 mai 2026</span>
+          </div>
+          <h3 class="font-heading font-bold text-brun text-sm leading-snug mb-2">Lancement officiel de la plateforme numérique de l'ASBL</h3>
+          <p class="text-noir/60 text-xs font-body leading-relaxed mb-4">L'ASBL Les Amis de Doudou Fwamba inaugure son site web institutionnel, nouvel espace de communication et de mobilisation.</p>
+          <a href="actualites.html" class="text-or font-heading font-semibold text-xs hover:text-brun transition-colors flex items-center gap-1">
+            Lire plus <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Article 2 -->
+      <article class="news-card fade-up rounded-2xl overflow-hidden border border-gris">
+        <div class="news-img-wrap">
+          <img src="images/philipe/650518772_3209740695861496_7473363249300409744_n.jpg" alt="Rencontre de coordination" />
+        </div>
+        <div class="p-5">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="bg-beige text-brun font-heading font-semibold text-xs px-2.5 py-1 rounded-full">Coordination</span>
+            <span class="text-noir/40 text-xs font-body">15 mai 2026</span>
+          </div>
+          <h3 class="font-heading font-bold text-brun text-sm leading-snug mb-2">Rencontre de coordination avec les membres de l'ASBL</h3>
+          <p class="text-noir/60 text-xs font-body leading-relaxed mb-4">Une réunion productive a permis de définir les orientations stratégiques de l'ASBL pour les prochains mois.</p>
+          <a href="actualites.html" class="text-or font-heading font-semibold text-xs hover:text-brun transition-colors flex items-center gap-1">
+            Lire plus <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Article 3 -->
+      <article class="news-card fade-up rounded-2xl overflow-hidden border border-gris">
+        <div class="news-img-wrap">
+          <img src="images/autres/702320176_3276563015845930_5773675589850744360_n.jpg" alt="Campagne de sensibilisation" />
+        </div>
+        <div class="p-5">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="bg-beige text-brun font-heading font-semibold text-xs px-2.5 py-1 rounded-full">Sensibilisation</span>
+            <span class="text-noir/40 text-xs font-body">8 mai 2026</span>
+          </div>
+          <h3 class="font-heading font-bold text-brun text-sm leading-snug mb-2">Campagne de sensibilisation autour des valeurs citoyennes</h3>
+          <p class="text-noir/60 text-xs font-body leading-relaxed mb-4">L'ASBL lance une campagne de sensibilisation pour promouvoir les valeurs de responsabilité et d'unité.</p>
+          <a href="actualites.html" class="text-or font-heading font-semibold text-xs hover:text-brun transition-colors flex items-center gap-1">
+            Lire plus <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Article 4 -->
+      <article class="news-card fade-up rounded-2xl overflow-hidden border border-gris">
+        <div class="news-img-wrap">
+          <img src="images/autres/702178305_3276562885845943_1071761698094639110_n.jpg" alt="Préparation activités communautaires" />
+        </div>
+        <div class="p-5">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="bg-beige text-brun font-heading font-semibold text-xs px-2.5 py-1 rounded-full">Communautaire</span>
+            <span class="text-noir/40 text-xs font-body">2 mai 2026</span>
+          </div>
+          <h3 class="font-heading font-bold text-brun text-sm leading-snug mb-2">Préparation des prochaines activités communautaires</h3>
+          <p class="text-noir/60 text-xs font-body leading-relaxed mb-4">L'équipe de coordination prépare activement les prochaines initiatives communautaires prévues pour juin 2026.</p>
+          <a href="actualites.html" class="text-or font-heading font-semibold text-xs hover:text-brun transition-colors flex items-center gap-1">
+            Lire plus <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 7 — GALERIE (aperçu)
+════════════════════════════════════════════════════════════ -->
+<section id="galerie" class="py-20 lg:py-28 bg-beige/30">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between mb-12 gap-4">
+      <div class="fade-up">
+        <p class="font-heading font-semibold text-or text-sm tracking-widest uppercase mb-2">Photos et événements</p>
+        <h2 class="font-heading font-bold text-brun text-3xl lg:text-4xl mb-3">Galerie</h2>
+        <div class="sep" style="margin-left:0;"></div>
+      </div>
+      <a href="galerie.html" class="btn-outline-or shrink-0 fade-up self-start sm:self-end">
+        Voir la galerie complète
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+      </a>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+      <div class="gallery-item fade-up h-52 md:h-64">
+        <img src="images/autres/702182054_3276563542512544_2629528908003239981_n.jpg" alt="Activité ASBL" />
+        <div class="gallery-overlay"><p class="text-white font-heading font-semibold text-sm">Activités</p></div>
+      </div>
+      <div class="gallery-item fade-up h-52 md:h-64">
+        <img src="images/philipe/702146675_3276567435845488_6548788152045208934_n.jpg" alt="Coordination ASBL" />
+        <div class="gallery-overlay"><p class="text-white font-heading font-semibold text-sm">Coordination</p></div>
+      </div>
+      <div class="gallery-item fade-up h-52 md:h-64">
+        <img src="images/autres/702320787_3276565919178973_486006822413538393_n.jpg" alt="Événement ASBL" />
+        <div class="gallery-overlay"><p class="text-white font-heading font-semibold text-sm">Événements</p></div>
+      </div>
+      <div class="gallery-item fade-up h-52 md:h-64">
+        <img src="images/dudu/637390891_3190825821086317_7344694983824554641_n.jpg" alt="Doudou Fwamba" />
+        <div class="gallery-overlay"><p class="text-white font-heading font-semibold text-sm">S.E. Doudou Fwamba</p></div>
+      </div>
+      <div class="gallery-item fade-up h-52 md:h-64">
+        <img src="images/philipe/644502400_3199335770235322_5631635992411241916_n.jpg" alt="Philippe Matanzi" />
+        <div class="gallery-overlay"><p class="text-white font-heading font-semibold text-sm">M. Philippe Matanzi</p></div>
+      </div>
+      <div class="gallery-item fade-up h-52 md:h-64">
+        <img src="images/autres/702571138_3276565319179033_2711909838062842666_n.jpg" alt="Rencontre ASBL" />
+        <div class="gallery-overlay"><p class="text-white font-heading font-semibold text-sm">Rencontres</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 8 — NOUS REJOINDRE
+     Note: Formulaire prévu pour intégration avec Formspree,
+     Netlify Forms, EmailJS ou Google Forms.
+════════════════════════════════════════════════════════════ -->
+<section id="rejoindre" class="py-20 lg:py-28 bg-brun relative overflow-hidden">
+  <!-- Décorations -->
+  <div class="absolute top-0 right-0 w-96 h-96 bg-or/5 rounded-full blur-3xl pointer-events-none"></div>
+  <div class="absolute bottom-0 left-0 w-64 h-64 bg-blanc/5 rounded-full blur-3xl pointer-events-none"></div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-14 items-start">
+
+      <!-- Texte gauche -->
+      <div class="fade-left">
+        <p class="font-heading font-semibold text-or text-sm tracking-widest uppercase mb-2">Rejoindre l'ASBL</p>
+        <h2 class="font-heading font-bold text-blanc text-3xl lg:text-4xl mb-4">Nous rejoindre</h2>
+        <div class="sep" style="margin-left:0; background: linear-gradient(90deg,#CD8F1C,#F8DDB2);"></div>
+        <p class="text-blanc/75 font-body leading-relaxed mb-8">
+          Vous partagez les valeurs de rigueur, de patriotisme, de solidarité et d'engagement citoyen ?
+          Rejoignez l'ASBL Les Amis de Doudou Fwamba et participez à une dynamique collective
+          tournée vers l'unité et le développement.
+        </p>
+
+        <!-- Avantages -->
+        <div class="space-y-4">
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 bg-or/20 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+              <svg class="w-4 h-4 text-or" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            </div>
+            <div>
+              <p class="font-heading font-semibold text-blanc text-sm">Intégrez une communauté engagée</p>
+              <p class="text-blanc/55 font-body text-sm">Rejoignez des personnes partageant les mêmes valeurs et idéaux.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 bg-or/20 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+              <svg class="w-4 h-4 text-or" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            </div>
+            <div>
+              <p class="font-heading font-semibold text-blanc text-sm">Participez aux activités de l'ASBL</p>
+              <p class="text-blanc/55 font-body text-sm">Événements, rencontres, actions sociales et mobilisations citoyennes.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 bg-or/20 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+              <svg class="w-4 h-4 text-or" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            </div>
+            <div>
+              <p class="font-heading font-semibold text-blanc text-sm">Contribuez au développement de la RDC</p>
+              <p class="text-blanc/55 font-body text-sm">Agissez concrètement pour la cohésion et le progrès de votre pays.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulaire -->
+      <div class="fade-right">
+        <div class="bg-white rounded-2xl p-7 lg:p-8 shadow-2xl">
+          <h3 class="font-heading font-bold text-brun text-xl mb-1">Formulaire d'adhésion</h3>
+          <p class="text-noir/50 font-body text-sm mb-6">Remplissez ce formulaire pour rejoindre l'ASBL.</p>
+
+          <!--
+            Intégration statique — pour connecter ce formulaire :
+            • Formspree : action="https://formspree.io/f/VOTRE_ID" method="POST"
+            • Netlify Forms : ajouter l'attribut netlify
+            • EmailJS : utiliser la bibliothèque EmailJS
+          -->
+          <form data-static-form class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="form-label">Nom complet *</label>
+                <input type="text" class="form-input" placeholder="Jean Dupont" required />
+              </div>
+              <div>
+                <label class="form-label">Téléphone *</label>
+                <input type="tel" class="form-input" placeholder="+243 8XX XXX XXX" required />
+              </div>
+            </div>
+            <div>
+              <label class="form-label">Adresse email *</label>
+              <input type="email" class="form-input" placeholder="exemple@email.com" required />
+            </div>
+            <div>
+              <label class="form-label">Commune / Ville *</label>
+              <input type="text" class="form-input" placeholder="Commune de Gombe, Kinshasa" required />
+            </div>
+            <div>
+              <label class="form-label">Motivation</label>
+              <textarea class="form-input resize-none" rows="3" placeholder="Expliquez brièvement votre motivation pour rejoindre l'ASBL..."></textarea>
+            </div>
+            <button type="submit" class="btn-brun w-full justify-center">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+              Envoyer ma demande
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 9 — CONTACT
+════════════════════════════════════════════════════════════ -->
+<section id="contact" class="py-20 lg:py-28 bg-blanc">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-14 fade-up">
+      <p class="font-heading font-semibold text-or text-sm tracking-widest uppercase mb-2">Écrivez-nous</p>
+      <h2 class="font-heading font-bold text-brun text-3xl lg:text-4xl mb-4">Contact</h2>
+      <div class="sep sep-center"></div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+
+      <!-- Infos contact -->
+      <div class="space-y-6 fade-left">
+        <h3 class="font-heading font-bold text-brun text-xl mb-4">Nos coordonnées</h3>
+
+        <div class="flex items-start gap-4">
+          <div class="w-11 h-11 bg-beige rounded-xl flex items-center justify-center flex-shrink-0">
+            <svg class="w-5 h-5 text-brun" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <div>
+            <p class="font-heading font-semibold text-brun text-sm">Adresse</p>
+            <p class="text-noir/60 font-body text-sm leading-relaxed">Kinshasa, République Démocratique du Congo</p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4">
+          <div class="w-11 h-11 bg-beige rounded-xl flex items-center justify-center flex-shrink-0">
+            <svg class="w-5 h-5 text-brun" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          </div>
+          <div>
+            <p class="font-heading font-semibold text-brun text-sm">Téléphone</p>
+            <p class="text-noir/60 font-body text-sm">+243 8XX XXX XXX</p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4">
+          <div class="w-11 h-11 bg-beige rounded-xl flex items-center justify-center flex-shrink-0">
+            <svg class="w-5 h-5 text-brun" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </div>
+          <div>
+            <p class="font-heading font-semibold text-brun text-sm">Email</p>
+            <a href="mailto:contact@amisdefwamba.cd" class="text-or hover:text-brun font-body text-sm transition-colors">contact@amisdefwamba.cd</a>
+          </div>
+        </div>
+
+        <!-- Réseaux sociaux -->
+        <div>
+          <p class="font-heading font-semibold text-brun text-sm mb-3">Réseaux sociaux</p>
+          <div class="flex gap-3">
+            <a href="#" class="social-btn !bg-beige !text-brun hover:!bg-brun hover:!text-blanc" aria-label="Facebook">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="#" class="social-btn !bg-beige !text-brun hover:!bg-brun hover:!text-blanc" aria-label="X/Twitter">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" class="social-btn !bg-beige !text-brun hover:!bg-brun hover:!text-blanc" aria-label="WhatsApp">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+            <a href="#" class="social-btn !bg-beige !text-brun hover:!bg-brun hover:!text-blanc" aria-label="YouTube">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Espace Google Maps (à intégrer ultérieurement) -->
+        <div class="bg-gris rounded-xl h-44 flex items-center justify-center border border-gris">
+          <div class="text-center text-noir/40">
+            <svg class="w-8 h-8 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+            <p class="font-body text-xs">Carte Google Maps à intégrer</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulaire contact -->
+      <div class="lg:col-span-2 fade-right">
+        <div class="bg-white rounded-2xl p-7 lg:p-8 shadow-sm border border-gris">
+          <h3 class="font-heading font-bold text-brun text-xl mb-1">Envoyez-nous un message</h3>
+          <p class="text-noir/50 font-body text-sm mb-6">Nous vous répondrons dans les meilleurs délais.</p>
+
+          <!--
+            Intégration statique — pour connecter ce formulaire :
+            • Formspree : action="https://formspree.io/f/VOTRE_ID" method="POST"
+            • Netlify Forms : ajouter l'attribut netlify
+          -->
+          <form data-static-form class="space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label class="form-label">Nom complet *</label>
+                <input type="text" class="form-input" placeholder="Votre nom" required />
+              </div>
+              <div>
+                <label class="form-label">Adresse email *</label>
+                <input type="email" class="form-input" placeholder="votre@email.com" required />
+              </div>
+            </div>
+            <div>
+              <label class="form-label">Sujet *</label>
+              <input type="text" class="form-input" placeholder="Objet de votre message" required />
+            </div>
+            <div>
+              <label class="form-label">Message *</label>
+              <textarea class="form-input resize-none" rows="5" placeholder="Écrivez votre message ici..." required></textarea>
+            </div>
+            <button type="submit" class="btn-brun">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+              Envoyer le message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════════════════ -->
+<footer>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+      <!-- Col 1 : ASBL -->
+      <div>
+        <a href="index.html" class="flex items-center gap-3 mb-5">
+          <img src="images/autres/logo.png" alt="Logo ASBL" class="w-12 h-12 rounded-full border-2 border-or object-cover" />
+          <div>
+            <p class="font-heading font-bold text-blanc text-sm leading-tight">Les Amis de</p>
+            <p class="font-heading font-bold text-or text-sm leading-tight">Doudou Fwamba</p>
+          </div>
+        </a>
+        <p class="text-sm text-gray-500 leading-relaxed mb-5">
+          Une ASBL citoyenne engagée dans la promotion des valeurs de rigueur, de patriotisme et de solidarité au service de la RDC.
+        </p>
+        <div class="flex gap-3">
+          <a href="#" class="social-btn" aria-label="Facebook">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="X/Twitter">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="WhatsApp">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="YouTube">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="Instagram">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Col 2 : Liens rapides -->
+      <div>
+        <h4 class="font-heading font-bold text-blanc text-sm mb-5 pb-2 border-b border-white/10">Liens rapides</h4>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="index.html#a-propos">À propos de l'ASBL</a></li>
+          <li><a href="biographie.html">Biographie</a></li>
+          <li><a href="index.html#coordonnateur">Mot du Coordonnateur</a></li>
+          <li><a href="actions.html">Nos actions</a></li>
+          <li><a href="actualites.html">Actualités</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="index.html#rejoindre">Nous rejoindre</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3 : Coordination -->
+      <div>
+        <h4 class="font-heading font-bold text-blanc text-sm mb-5 pb-2 border-b border-white/10">Coordination</h4>
+        <div class="space-y-3 text-sm text-gray-500">
+          <div>
+            <p class="text-gray-300 font-semibold font-heading text-xs uppercase tracking-wide mb-1">Coordination générale</p>
+            <p>Monsieur Philippe Matanzi</p>
+          </div>
+          <div>
+            <p class="text-gray-300 font-semibold font-heading text-xs uppercase tracking-wide mb-1">Siège social</p>
+            <p>Kinshasa, RDC</p>
+          </div>
+          <div>
+            <p class="text-gray-300 font-semibold font-heading text-xs uppercase tracking-wide mb-1">Email</p>
+            <a href="mailto:contact@amisdefwamba.cd" class="text-or hover:text-or/80">contact@amisdefwamba.cd</a>
+          </div>
+          <div>
+            <p class="text-gray-300 font-semibold font-heading text-xs uppercase tracking-wide mb-1">Slogan</p>
+            <p class="italic text-gray-500">Rigueur, patriotisme et solidarité au service de la RDC.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Col 4 : Newsletter -->
+      <div>
+        <h4 class="font-heading font-bold text-blanc text-sm mb-5 pb-2 border-b border-white/10">Newsletter</h4>
+        <p class="text-gray-500 text-sm leading-relaxed mb-4">Recevez nos actualités et informations directement dans votre boite email.</p>
+        <form class="newsletter-form space-y-2">
+          <input type="email" required
+                 placeholder="Votre adresse email"
+                 class="w-full bg-white/7 border border-white/15 text-blanc placeholder-gray-600 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:border-or transition-colors" />
+          <button type="submit" class="btn-or w-full justify-center !text-sm !py-2.5">S'abonner à la newsletter</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="mt-12 pt-6 border-t border-white/8 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-gray-600">
+      <p>© 2026 Les Amis de Doudou Fwamba. Tous droits réservés.</p>
+      <p>Designed and developed by <span class="text-or font-heading font-semibold">Guy Bokoka</span></p>
+    </div>
+  </div>
+</footer>
+
+<!-- Bouton retour en haut -->
+<button id="back-to-top" aria-label="Retour en haut">
+  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7"/>
+  </svg>
+</button>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
